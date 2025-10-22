@@ -64,4 +64,4 @@ Ce projet est entièrement en **HTML pur**, sans CSS ni JavaScript, avec une mis
   1. Clonez le dépôt :
 
   ```bash
-    git clone https://github.com/<votre-utilisateur>/makhmekh-menu.git
+    git clone https://github.com/MouradMhadhbi/restaurant.git
